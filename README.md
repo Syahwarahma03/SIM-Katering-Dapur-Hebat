@@ -14,8 +14,6 @@ Proyek mata kuliah Sistem Informasi Manajemen, Program Studi Teknik Informatika,
 |---|---|
 | 👩‍🎓 Penulis | Syahwa Rahma Andini, NIM 241011402529, kelas 05TPLP012 |
 | 🌐 Aplikasi | https://sim-katering-dapur-hebat.vercel.app |
-| 📄 Laporan | [`Laporan-SIM-Katering-Dapur-Hebat.pdf`](Laporan-SIM-Katering-Dapur-Hebat.pdf), 33 halaman |
-| 📊 Presentasi | [`Presentasi-SIM-Katering-Dapur-Hebat.pptx`](Presentasi-SIM-Katering-Dapur-Hebat.pptx) dan [`.pdf`](Presentasi-SIM-Katering-Dapur-Hebat.pdf), 17 slide |
 | 🎨 Mockup di Canva | https://canva.link/ybdctjzfxr4nx2l |
 | 🖌️ Mockup di Figma | https://www.figma.com/design/qvBYKP12YZLAytBmIJahLh/Mockup-SIM-Katering-Dapur-Hebat |
 
@@ -28,7 +26,6 @@ Proyek mata kuliah Sistem Informasi Manajemen, Program Studi Teknik Informatika,
 | Mockup tujuh layar: papan FigCraft, Canva, dan Figma | ✅ Selesai |
 | Aplikasi F-01 sampai F-11 | ✅ Selesai dan online |
 | Uji: 24 unit test, 13 uji alur otomatis | ✅ Lulus |
-| Bahan presentasi 17 slide | ✅ Selesai |
 
 🗓️ Agenda berikutnya, bukan pekerjaan yang tertinggal: presentasi di P13, lalu revisi di P14 dan pengisian Tabel Catatan Revisi di Lampiran laporan.
 
@@ -37,16 +34,9 @@ Proyek mata kuliah Sistem Informasi Manajemen, Program Studi Teknik Informatika,
 | File | Isi |
 |---|---|
 | [`Laporan-SIM-Katering-Dapur-Hebat.pdf`](Laporan-SIM-Katering-Dapur-Hebat.pdf) | 📄 Laporan proyek |
-| [`Presentasi-SIM-Katering-Dapur-Hebat.pptx`](Presentasi-SIM-Katering-Dapur-Hebat.pptx) | 📊 Bahan presentasi dengan catatan pembicara, dapat diedit di PowerPoint |
-| [`Presentasi-SIM-Katering-Dapur-Hebat.pdf`](Presentasi-SIM-Katering-Dapur-Hebat.pdf) | 📊 Bahan presentasi versi PDF |
 | [`mockup/papan-mockup.png`](mockup/papan-mockup.png) | 🎨 Papan mockup tujuh layar; sumbernya `mockup/mockup-sim-katering.figcraft` |
 | `diagram/` | 🧩 Empat diagram, masing-masing `.drawio` dan `.png` |
 | `fonts/` | 🔤 Huruf Plus Jakarta Sans (lisensi OFL) |
-
-Dua catatan pemakaian:
-
-- File presentasi `.pptx` memakai huruf Plus Jakarta Sans, sama dengan aplikasi. Di komputer yang belum memilikinya, pasang dulu file di `fonts/`; tanpa itu PowerPoint mengganti hurufnya dan tata letak bisa bergeser. Versi PDF tidak terpengaruh.
-- Versi Word laporan, template dosen, logo, dan skrip pembuat laporan tidak ikut di repo. Jika versi Word diedit, klik kanan daftar isi lalu pilih Update Field agar nomor halamannya mengikuti.
 
 ## 🚀 Aplikasi
 
